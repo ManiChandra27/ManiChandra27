@@ -1,16 +1,28 @@
-## Hi there 👋
+# 👋 Hi, I'm Mani Chandra!
 
-<!--
-**ManiChandra27/ManiChandra27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💡 Passionate about **Machine Learning, Web Development, and APIs**  
+🌱 Currently exploring **FastAPI, Next.js, and AI-powered dashboards**  
+⚡ Always excited to build projects that make data come alive 🚀  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- **Languages**: Python, JavaScript, TypeScript  
+- **Frameworks**: FastAPI, React, Next.js  
+- **Data Science**: Pandas, NumPy, scikit-learn  
+- **Frontend**: TailwindCSS, Recharts  
+- **Tools**: Git, GitHub, VS Code, Vercel, Render  
+
+
+## 🚀 Featured Projects
+- 🌍 **AQI Dashboard** – Real-time air quality monitoring with ML predictions  
+- 🤖 **ML Models** – Training & deployment of predictive models with FastAPI  
+- ⚡ **Fullstack Apps** – Modern web apps with Next.js & Tailwind  
+
+---
+
+## 🌐 Connect with Me
+- [LinkedIn](www.linkedin.com/in/mani-chandra-k)  
+
+
+✨ *Thanks for visiting my profile! Have a great day!* ✨
