@@ -22,7 +22,7 @@
 ---
 
 ## 🌐 Connect with Me
-- [LinkedIn](www.linkedin.com/in/mani-chandra-k)  
+- [LinkedIn](https://www.linkedin.com/in/mani-chandra-sridev-k/)  
 
 
 ✨ *Thanks for visiting my profile! Have a great day!* ✨
